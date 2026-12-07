@@ -1,5 +1,9 @@
 # ShoppingLens 공지사항
-게시일: 2026-11-20
+게시일: 2026-12-08
+## 쇼핑렌즈 1.6.5
+[![1.6.5업데이트!](https://raw.githubusercontent.com/seolha30/Tubelens/refs/heads/main/1.6.5.jpg)](https://youtu.be/4QruReCL2m0)
+[위 이미지 클릭하여 확인!]
+
 ## 쇼핑렌즈 1.6.4
 [![1.6.4업데이트!](https://raw.githubusercontent.com/seolha30/Tubelens/refs/heads/main/1.6.4.jpg)](https://youtu.be/A__9pZAEfSY)
 [위 이미지 클릭하여 확인!]
