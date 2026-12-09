@@ -44,9 +44,6 @@
 [![챗봇강화 업데이트!](https://raw.githubusercontent.com/seolha30/Tubelens/refs/heads/main/chatup.jpg)](https://youtu.be/2h7ZD5xJ1y8)
 [위 이미지 클릭하여 확인!]
 
-[![버텍스 API 및 $300 크레딧 받기!](https://raw.githubusercontent.com/seolha30/Tubelens/refs/heads/main/vertex2.jpg)](https://youtu.be/x4kTl5yuTMY)
-[위 이미지 클릭하여 확인!]
-
 [![타입캐스트 20만 무료 크레딧 받기!](https://raw.githubusercontent.com/seolha30/Tubelens/refs/heads/main/tacax4.jpg)](https://www.tubelens.kr/liteplan20/)
 [위 이미지 클릭하여 확인!]
 
